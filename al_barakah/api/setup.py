@@ -9,10 +9,10 @@ def repair_navigation():
     icon = frappe.db.exists('Desktop Icon', 'Al-Barakah')
     if not icon:
         doc = frappe.new_doc('Desktop Icon')
-        doc.update({'label': 'Al-Barakah', 'icon_type': 'App', 'app': 'al_barakah', 'link_type': 'External', 'link': '/desk/al-barakah', 'logo_url': '/assets/al_barakah/images/logo.jpg', 'standard': 1, 'hidden': 0})
+        doc.update({'label': 'Al-Barakah', 'icon_type': 'App', 'app': 'al_barakah', 'link_type': 'External', 'link': '/desk/abc-material-transfers', 'logo_url': '/assets/al_barakah/images/logo.jpg', 'standard': 1, 'hidden': 0})
         doc.insert(ignore_permissions=True)
     else:
-        frappe.db.set_value('Desktop Icon', icon, {'app': 'al_barakah', 'icon_type': 'App', 'link': '/desk/al-barakah', 'logo_url': '/assets/al_barakah/images/logo.jpg', 'standard': 1, 'hidden': 0}, update_modified=False)
+        frappe.db.set_value('Desktop Icon', icon, {'app': 'al_barakah', 'icon_type': 'App', 'link': '/desk/abc-material-transfers', 'logo_url': '/assets/al_barakah/images/logo.jpg', 'standard': 1, 'hidden': 0}, update_modified=False)
     main = frappe.get_doc('Workspace', 'Al-Barakah')
     if not any(row.type == 'Link' and row.link_to == page for row in main.links):
         main.append('links', {'type': 'Card Break', 'label': 'Material Transfer'})

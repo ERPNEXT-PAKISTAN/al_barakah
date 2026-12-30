@@ -6,7 +6,7 @@ app_email = "admin@al-barakahcertifiedest.com"
 app_license = "mit"
 app_logo_url = "/assets/al_barakah/images/logo.jpg"
 app_include_js = ["/assets/al_barakah/js/refresh_pages.js"]
-add_to_apps_screen = [{"name": "al_barakah", "logo": "/assets/al_barakah/images/logo.jpg", "title": "Al-Barakah", "route": "/desk/al-barakah"}]
+add_to_apps_screen = [{"name": "al_barakah", "logo": "/assets/al_barakah/images/logo.jpg", "title": "Al-Barakah", "route": "/desk/abc-material-transfers"}]
 
 # Apps
 # ------------------

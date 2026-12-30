@@ -1,21 +1,21 @@
 {
  "doctype": "Page",
- "name": "sales-order-production",
- "page_name": "sales-order-production",
- "title": "Sales Order Production",
+ "name": "al-barakah",
+ "page_name": "al-barakah",
+ "title": "Al-Barakah",
  "module": "Al-Barakah",
  "standard": "Yes",
  "roles": [
+  {"role": "Stock User"},
+  {"role": "Stock Manager"},
   {"role": "Sales User"},
   {"role": "Sales Manager"},
   {"role": "Manufacturing User"},
   {"role": "Manufacturing Manager"},
-  {"role": "Stock User"},
-  {"role": "Stock Manager"},
   {"role": "System Manager"}
  ],
- "creation": "2026-12-18 00:00:00",
- "modified": "2026-12-18 00:00:00",
+ "creation": "2026-12-30 00:00:00",
+ "modified": "2026-12-30 00:00:00",
  "modified_by": "Administrator",
  "owner": "Administrator",
  "docstatus": 0,
@@ -23,4 +23,4 @@
  "content": null,
  "script": null,
  "style": null
-}
+ }
