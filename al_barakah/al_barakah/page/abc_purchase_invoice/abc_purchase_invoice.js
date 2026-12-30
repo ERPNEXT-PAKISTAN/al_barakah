@@ -19,6 +19,7 @@ frappe.pages["abc-purchase-invoice"].on_page_load = function (wrapper) {
  controls.remarks=control(root.find("[data-remarks]"),"remarks","Remarks","Small Text",null,false);
  controls.set_warehouse.$wrapper.wrap('<div data-warehouse style="display:none"></div>');
  controls.update_stock.$input.on("change",()=>root.find("[data-warehouse]").toggle(!!controls.update_stock.get_value()));
+ controls.update_stock.set_value(1);root.find("[data-warehouse]").show();
  const today=frappe.datetime.get_today();controls.posting_date.set_value(today);controls.due_date.set_value(today);
  const defaultCompany=frappe.defaults.get_user_default("Company");if(defaultCompany)controls.company.set_value(defaultCompany);
  const rows=[];
