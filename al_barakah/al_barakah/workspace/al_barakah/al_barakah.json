@@ -14,9 +14,11 @@
   {"type": "Link", "label": "Material Transfer Entries", "link_type": "Page", "link_to": "abc-material-transfers"},
   {"type": "Link", "label": "Multi Material Transfer", "link_type": "Page", "link_to": "abc-multi-material-transfer"},
   {"type": "Link", "label": "Purchase Invoice Entry", "link_type": "Page", "link_to": "abc-purchase-invoice"},
-  {"type": "Link", "label": "Expense Claim Entry", "link_type": "Page", "link_to": "abc-expense-claim"}
+  {"type": "Link", "label": "Expense Claim Entry", "link_type": "Page", "link_to": "abc-expense-claim"},
+  {"type": "Card Break", "label": "Payments"},
+  {"type": "Link", "label": "Payment Entry", "link_type": "Page", "link_to": "abc-payment-entry"}
  ],
- "content": "[]",
+ "content": "[{\"id\": \"abcStock01\", \"type\": \"card\", \"data\": {\"card_name\": \"Material Transfers\", \"col\": 4}}, {\"id\": \"abcPayLink\", \"type\": \"card\", \"data\": {\"card_name\": \"Payments\", \"col\": 4}}]",
  "creation": "2026-12-16 00:00:00",
  "modified": "2026-12-30 00:00:00",
  "modified_by": "Administrator",
