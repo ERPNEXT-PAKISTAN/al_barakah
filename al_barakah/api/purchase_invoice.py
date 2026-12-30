@@ -6,7 +6,7 @@ from frappe.utils import getdate
 
 
 @frappe.whitelist(methods=["POST"])
-def create_purchase_invoice(supplier, company, posting_date, due_date, items):
+def create_purchase_invoice(supplier, company, posting_date, due_date, items, bill_no=None, bill_date=None, custom_type_filter=None, update_stock=0, set_warehouse=None):
 	if not frappe.has_permission("Purchase Invoice", "create"):
 		frappe.throw(_("You need permission to create Purchase Invoices."), frappe.PermissionError)
 	if not supplier or not company or not posting_date or not due_date:
@@ -29,6 +29,17 @@ def create_purchase_invoice(supplier, company, posting_date, due_date, items):
 	doc.company = company
 	doc.posting_date = posting_date
 	doc.due_date = due_date
+	doc.bill_no = bill_no
+	doc.bill_date = getdate(bill_date) if bill_date else None
+	if frappe.get_meta("Purchase Invoice").has_field("custom_type_filter"):
+		doc.custom_type_filter = custom_type_filter
+	doc.update_stock = 1 if int(update_stock or 0) else 0
+	if doc.update_stock and set_warehouse:
+		warehouse = frappe.get_doc("Warehouse", set_warehouse)
+		warehouse.check_permission("read")
+		if warehouse.company != company or warehouse.disabled or warehouse.is_group:
+			frappe.throw(_("Choose an active leaf warehouse belonging to the selected company."))
+		doc.set_warehouse = set_warehouse
 	for entry in items:
 		if not isinstance(entry, dict) or not entry.get("item_code"):
 			frappe.throw(_("Every row must have an item."))
