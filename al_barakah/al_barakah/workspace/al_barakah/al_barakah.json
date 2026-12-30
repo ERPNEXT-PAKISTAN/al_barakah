@@ -13,7 +13,8 @@
   {"type": "Link", "label": "Material Transfer", "link_type": "Page", "link_to": "abc-material-transfer"},
   {"type": "Link", "label": "Material Transfer Entries", "link_type": "Page", "link_to": "abc-material-transfers"},
   {"type": "Link", "label": "Multi Material Transfer", "link_type": "Page", "link_to": "abc-multi-material-transfer"},
-  {"type": "Link", "label": "Purchase Invoice Entry", "link_type": "Page", "link_to": "abc-purchase-invoice"}
+  {"type": "Link", "label": "Purchase Invoice Entry", "link_type": "Page", "link_to": "abc-purchase-invoice"},
+  {"type": "Link", "label": "Expense Claim Entry", "link_type": "Page", "link_to": "abc-expense-claim"}
  ],
  "content": "[]",
  "creation": "2026-12-16 00:00:00",
