@@ -1,0 +1,19 @@
+{
+ "app": "al_barakah",
+ "doctype": "Dock",
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "home",
+   "link_to": "Al-Barakah",
+   "link_type": "Sidebar",
+   "title": "Al-Barakah"
+  }
+ ],
+ "name": "al_barakah",
+ "creation": "2026-12-16 00:00:00",
+ "modified": "2026-12-16 00:00:00",
+ "modified_by": "Administrator",
+ "owner": "Administrator"
+}

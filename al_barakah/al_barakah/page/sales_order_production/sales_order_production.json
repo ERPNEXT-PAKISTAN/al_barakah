@@ -1,0 +1,26 @@
+{
+ "doctype": "Page",
+ "name": "sales-order-production",
+ "page_name": "sales-order-production",
+ "title": "Sales Order Production",
+ "module": "Al-Barakah",
+ "standard": "Yes",
+ "roles": [
+  {"role": "Sales User"},
+  {"role": "Sales Manager"},
+  {"role": "Manufacturing User"},
+  {"role": "Manufacturing Manager"},
+  {"role": "Stock User"},
+  {"role": "Stock Manager"},
+  {"role": "System Manager"}
+ ],
+ "creation": "2026-12-18 00:00:00",
+ "modified": "2026-12-18 00:00:00",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "docstatus": 0,
+ "idx": 0,
+ "content": null,
+ "script": null,
+ "style": null
+}
